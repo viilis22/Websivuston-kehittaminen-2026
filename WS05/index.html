@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WS05 - Responsive Design</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Responsive Portfolio</h1>
+        <nav class="responsive-nav">
+             <button class="menu-toggle">☰ Menu</button>
+            <ul class="nav-list">
+                <li><a href="#about">About</a></li>
+                <li><a href="#grid-demo">Skills</a></li>
+                <li><a href="#flex-demo">Focus</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="responsive-test">
+            <h2>Media Query Test</h2>
+            <div class="media-query-box">
+                Resize the window to see me change color!
+            </div>
+            <p>Blue = Desktop | Coral = Mobile</p>
+        </section>
+
+        <section id="grid-demo">
+            <h2>Skills (Responsive Grid)</h2>
+            <div class="grid-container">
+                <div class="grid-item">HTML5</div>
+                <div class="grid-item">CSS3</div>
+                <div class="grid-item">JavaScript</div>
+                <div class="grid-item">3D Modeling</div>
+                <div class="grid-item">Graphic Design</div>
+                <div class="grid-item">UI/UX</div>
+            </div>
+        </section>
+
+        <section id="flex-demo">
+            <h2>Focus Areas (Responsive Flex)</h2>
+            <div class="flex-container">
+                <div class="box">Creative Design</div>
+                <div class="box">Technical 3D</div>
+                <div class="box">Web Dev</div>
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>

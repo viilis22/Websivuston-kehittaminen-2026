@@ -1,0 +1,51 @@
+.media-query-box {
+    padding: 40px;
+    text-align: center;
+    background-color: lightblue;
+    color: #004085;
+    font-weight: bold;
+    border-radius: 8px;
+}
+
+
+@media (max-width: 600px) {
+    
+    body {
+        margin: 10px; 
+    }
+
+  
+    .grid-container {
+        grid-template-columns: 1fr;
+    }
+
+    
+    .flex-container {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .box {
+        width: 100%;
+        margin: 5px 0;
+    }
+
+  
+    .media-query-box {
+        background-color: lightcoral;
+        color: white;
+    }
+
+    
+    .nav-list {
+        display: none; 
+    }
+    
+    .menu-toggle {
+        display: block;
+        background: #444;
+        color: white;
+        padding: 10px;
+        margin: 0 auto;
+    }
+}

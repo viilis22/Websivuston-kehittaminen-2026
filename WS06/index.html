@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Viivi's Semantic Portfolio</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+  <nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">Viivi Leppikangas</a>
+      
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#about">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#contact">Contact</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#grid-demo">Skills</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main>
+    <div class="container mt-4">
+        <div class="alert alert-info alert-dismissible fade show" role="alert">
+            <strong>Welcome!</strong> I'm currently looking for new 3D modeling projects.
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+    </div>
+
+    </main>
+
+    <main>
+        
+        <section id="about">
+            <h2>About Me</h2>
+            <p>I am a 23 years old student interested in graphic design and 3D modeling.</p>
+            
+            <img src="me.jpg.jpg" alt="Picture of Viivi Leppikangas" width="300" class="filter-image">
+            
+            <blockquote class="quote">
+                Design is not just what it looks like and feels like. Design is how it works.
+            </blockquote>
+        </section>
+
+        <section id="demo">
+            <h2>Interactive Elements</h2>
+            <button class="transition-button">Hover me</button>
+            
+            <div class="animation-box"></div>
+        </section>
+
+        <section id="hobbies">
+            <h2>My Hobbies</h2>
+            <ul class="pseudo-list">
+                <li>Going to the gym</li>
+                <li>Snowboarding</li>
+                <li>Gaming</li>
+                <li>Streaming</li>
+            </ul>
+        </section>
+
+        <section id="bootstrap-grid" class="py-5">
+        <div class="container text-center">
+            <h2 class="mb-4">Bootstrap Grid Demo</h2>
+            <div class="row">
+                <div class="col-md-4 col-12 border p-3 bg-white">
+                    <h3>Graphic Design</h3>
+                    <p>Creating visual and digital assets.</p>
+                </div>
+                <div class="col-md-4 col-12 border p-3 bg-light">
+                    <h3>3D Modeling</h3>
+                    <p>Building objects in 3D space.</p>
+                </div>
+                <div class="col-md-4 col-12 border p-3 bg-white">
+                    <h3>Web Development</h3>
+                    <p>Turning designs into websites.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="bootstrap-buttons" class="container my-5 text-center">
+        <h2>Bootstrap Buttons Showcase</h2>
+        <p>Experimenting with different button variants:</p>
+
+    <div class="d-flex flex-wrap justify-content-center gap-3">
+            <button class="btn btn-primary">Primary (Blue)</button>
+            <button class="btn btn-secondary">Secondary (Gray)</button>
+            <button class="btn btn-success">Success (Green)</button>
+            <button class="btn btn-danger">Danger (Red)</button>
+            <button class="btn btn-warning">Warning (Yellow)</button>
+            <button class="btn btn-info">Info (Teal)</button>
+
+            <button class="btn btn-outline-primary">Outline Primary</button>
+            <button class="btn btn-outline-dark">Outline Dark</button>
+
+            <button class="btn btn-primary btn-lg">Large Button</button>
+            <button class="btn btn-secondary btn-sm">Small Button</button>
+        </div>
+    </section>
+
+        <section id="contact">
+            <h2>Get in Touch</h2>
+            <form>
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" value="Viivi Leppikangas">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" value="viivi.leppikangas@student.laurea.fi">
+                <input type="submit" value="Submit">
+            </form>
+        </section>
+
+    <section id="grid-demo">
+        <h2>My Skill Grid</h2>
+        <div class="grid-container">
+            <div class="grid-item">HTML5</div>
+            <div class="grid-item">CSS3</div>
+            <div class="grid-item">JavaScript</div>
+            <div class="grid-item">3D Modeling</div>
+            <div class="grid-item">Graphic Design</div>
+            <div class="grid-item">UI/UX</div>
+        </div>
+    </section>
+
+    <section id="flex-demo">
+        <h2>My Focus Areas</h2>
+        <div class="flex-container">
+            <div class="box">3D Modeling</div>
+            <div class="box">Graphic Design</div>
+            <div class="box">Web Dev</div>
+        </div>
+    </section>
+
+    <section id="responsive-demo">
+        <h2>Responsive Design Test</h2>
+        <div class="responsive-box">
+            Resize the window to see the color change!
+        </div>
+    </section>
+
+    <section id="responsive-layout-demo">
+        <h2>Responsive Columns</h2>
+        <div class="responsive-container">
+            <div class="column" style="background-color: #d1e7dd;">
+                <h3>Left Content</h3>
+                <p>On large screens, I am on the left. On mobile, I move to the top!</p>
+            </div>
+            <div class="column" style="background-color: #f8d7da;">
+                <h3>Right Content</h3>
+                <p>On large screens, I am on the right. On mobile, I move to the bottom!</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio-item">
+        <h2>Featured 3D Render</h2>
+        <div class="image-container">
+            <img src="me.jpg.jpg" alt="High Resolution Render" class="responsive-image">
+        </div>
+        <p>This image will shrink automatically if you make the browser window small.</p>
+    </section>
+
+    <section id="media-test">
+        <h2>Screen Size Detector</h2>
+        <div class="media-query-box">
+            Resize the window to see the color change!
+        </div>
+        <p style="text-align: center; font-size: 0.8em;">
+            Blue = Desktop/Tablet | Coral = Mobile
+        </p>
+    </section>
+
+    <section id="bootstrap-card" class="container my-5">
+        <h2 class="text-center mb-4">Project Showcase</h2>
+        <div class="row justify-content-center">
+            <div class="col-md-4 d-flex justify-content-center">
+                
+                <div class="card shadow-sm" style="width: 18rem;">
+                    <img src="me.jpg.jpg" class="card-img-top" alt="Viivi's Profile Image">
+                    
+                    <div class="card-body">
+                        <h5 class="card-title">Portfolio Card</h5>
+                        <p class="card-text">
+                            I have designed and modeled many different 3D objects using the lender application. 
+                        </p>
+                        <a href="#" class="btn btn-primary">View Project</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+</main>
+
+    <footer>
+        <p>Copyright 2026 Viivi Leppikangas</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
